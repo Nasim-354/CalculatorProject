@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css">
+
+    <title>Calculator Project</title>
+</head>
+
+<body>
+    <section class="head">
+        <div class="child">
+            <h1>Calculator</h1>
+            <div class='display text'>
+                <input type="text" id="result" name="display" value="0" >
+                <div class="row">
+                    <div class="col-md-6">
+                        <input type="button" id="result" onclick="myButton(`(`)" value="(" >
+                    </div> <br>
+                    <div class="col-md-6 top">
+                        <input type="button" id="result" onclick="myButton(`)`)" value=")">
+                    </div>
+                </div>
+            </div>
+            <div>
+                <input type="button" onclick="clearFunction()" value="AC">
+
+                <input type="button"  value="DE" onclick="myDelete()">
+
+                <input type="button" onclick="myButton('%')"  value="%">
+                <input type="button" onclick="myButton('+')"  value="+">
+            </div>
+            <div>
+                <input type="button" onclick  = "myButton('7')"  value="7">
+                <input type="button" onclick  = "myButton('8')" value="8">
+                <input type="button" onclick  = "myButton('9')" value="9">
+                <input type="button" onclick  = "myButton('-')"  value="-">
+            </div>
+            <div>
+                <input type="button" onclick  = "myButton('4')" value="4">
+                <input type="button" onclick  = "myButton('5')" value="5">
+                <input type="button" onclick  = "myButton('6')" value="6">
+                <input type="button" onclick  = "myButton('*')"  value="*">
+            </div>
+            <div>
+                <input type="button" onclick  = "myButton('1')" value="1">
+                <input type="button" onclick  = "myButton('2')" value="2">
+                <input type="button" onclick  = "myButton('3')" value="3">
+                <input type="button" onclick  = "myButton('/')"  value="/">
+            </div>
+            <div>
+                <input type="button" onclick  = "myButton('0')" value="0">
+                <input type="button" onclick  = "myButton('00')" value="00">
+                <input type="button" onclick  = "myButton('.')" value=".">
+                <input type="button" onclick="answer()"  value="=">
+            </div>
+           
+        </div>
+    </section>
+<script src="calculator.js"></script>
+</body>
+
+</html>
